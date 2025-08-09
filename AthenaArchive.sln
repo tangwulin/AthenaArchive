@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.Domain", "AthenaArchive.Domain\AthenaArchive.Domain.csproj", "{FCBDAD08-A012-4CEA-A12B-0D6F68D2D296}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.Application", "AthenaArchive.Application\AthenaArchive.Application.csproj", "{611C2757-2551-4ADE-A81B-03542295714B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.Infrastructure", "AthenaArchive.Infrastructure\AthenaArchive.Infrastructure.csproj", "{26EBFB68-F27E-4DBF-B51D-1E62CF05430D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.Api", "AthenaArchive.Api\AthenaArchive.Api.csproj", "{3ACB8BAD-8C46-4C22-AA7D-3A7E6E93E0E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.ScrapingWorker", "AthenaArchive.ScrapingWorker\AthenaArchive.ScrapingWorker.csproj", "{D4251F8B-FA8F-4E6F-8D3A-5FBE5D699403}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.MessageConsumerHost", "AthenaArchive.MessageConsumerHost\AthenaArchive.MessageConsumerHost.csproj", "{EDF2F53B-F43E-4EA9-888C-467A216FDC1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AthenaArchive.Scraper.Twitter", "AthenaArchive.Scraper.Twitter\AthenaArchive.Scraper.Twitter.csproj", "{B2242FB2-D911-45A2-8B9F-85AD698EFC4C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FCBDAD08-A012-4CEA-A12B-0D6F68D2D296}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCBDAD08-A012-4CEA-A12B-0D6F68D2D296}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCBDAD08-A012-4CEA-A12B-0D6F68D2D296}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCBDAD08-A012-4CEA-A12B-0D6F68D2D296}.Release|Any CPU.Build.0 = Release|Any CPU
+		{611C2757-2551-4ADE-A81B-03542295714B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{611C2757-2551-4ADE-A81B-03542295714B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{611C2757-2551-4ADE-A81B-03542295714B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{611C2757-2551-4ADE-A81B-03542295714B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26EBFB68-F27E-4DBF-B51D-1E62CF05430D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26EBFB68-F27E-4DBF-B51D-1E62CF05430D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26EBFB68-F27E-4DBF-B51D-1E62CF05430D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26EBFB68-F27E-4DBF-B51D-1E62CF05430D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3ACB8BAD-8C46-4C22-AA7D-3A7E6E93E0E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ACB8BAD-8C46-4C22-AA7D-3A7E6E93E0E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ACB8BAD-8C46-4C22-AA7D-3A7E6E93E0E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ACB8BAD-8C46-4C22-AA7D-3A7E6E93E0E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4251F8B-FA8F-4E6F-8D3A-5FBE5D699403}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4251F8B-FA8F-4E6F-8D3A-5FBE5D699403}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4251F8B-FA8F-4E6F-8D3A-5FBE5D699403}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4251F8B-FA8F-4E6F-8D3A-5FBE5D699403}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDF2F53B-F43E-4EA9-888C-467A216FDC1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDF2F53B-F43E-4EA9-888C-467A216FDC1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDF2F53B-F43E-4EA9-888C-467A216FDC1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDF2F53B-F43E-4EA9-888C-467A216FDC1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2242FB2-D911-45A2-8B9F-85AD698EFC4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2242FB2-D911-45A2-8B9F-85AD698EFC4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2242FB2-D911-45A2-8B9F-85AD698EFC4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2242FB2-D911-45A2-8B9F-85AD698EFC4C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

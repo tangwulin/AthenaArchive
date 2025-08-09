@@ -1,0 +1,6 @@
+@AthenaArchive.Api_HostAddress = http://localhost:5288
+
+GET {{AthenaArchive.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
